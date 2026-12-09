@@ -1,20 +1,20 @@
 {
-  "name": "reno",
-  "package": "reno",
-  "version": "1.0.0",
-  "title": "مكتبة reno — مكتبة reno للغة APL للغة APL",
-  "description": "مكتبة reno للغة APL. كلمات عربية للغة APL تلف حزمة reno.",
-  "entry": "reno_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "reno"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "reno"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-reno"
+ "name": "reno",
+ "package": "reno",
+ "version": "1.0.0",
+ "title": "مكتبة reno للغة APL",
+ "description": "مكتبة reno للغة APL. كلمات عربية للغة APL تلف حزمة reno.",
+ "entry": "reno_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "reno"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "reno"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-reno"
 }
