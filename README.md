@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة reno للغة APL
 
 مكتبة reno للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `reno`.
